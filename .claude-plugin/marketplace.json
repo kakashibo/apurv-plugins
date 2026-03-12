@@ -1,0 +1,22 @@
+{
+  "name": "apurv-plugins",
+  "owner": {
+    "name": "kakashibo"
+  },
+  "metadata": {
+    "description": "Plugins by kakashibo"
+  },
+  "plugins": [
+    {
+      "name": "weather-with-bill",
+      "source": {
+        "source": "github",
+        "repo": "kakashibo/weather-with-bill"
+      },
+      "description": "Weather reports delivered by Bill, your friendly TV weatherman",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["weather", "forecast", "bill", "rain", "temperature"]
+    }
+  ]
+}
